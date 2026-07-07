@@ -3,6 +3,9 @@ node_modules/
 // and this to ignore log files
 *.log
 .DS_Store   
-.env
 dist/
 build/  
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
